@@ -4,7 +4,7 @@
 
 ## Status: ukończony ✅
 
-Produkcja: wdrożenie na Vercelu z czerwca 2026, wyłączone po kursie.
+Produkcja: https://cleartable-demo.vercel.app (wdrożenie z czerwca 2026). Baza dema może być wyłączona, więc uruchom aplikację u siebie z tego repozytorium.
 
 Wszystkie 5 milestone'ów (M1→M5 z `goals.md`) zrealizowane. Pełny Core Flow przeszedł smoke test incognito @375px.
 
