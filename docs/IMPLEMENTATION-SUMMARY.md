@@ -4,7 +4,7 @@
 
 ## Status: ukończony ✅
 
-Produkcja: **https://cleartable-demo.vercel.app** (Vercel project `annagawlowskarealestates-projects/cleartable-demo`).
+Produkcja: wdrożenie na Vercelu z czerwca 2026, wyłączone po kursie.
 
 Wszystkie 5 milestone'ów (M1→M5 z `goals.md`) zrealizowane. Pełny Core Flow przeszedł smoke test incognito @375px.
 
@@ -59,7 +59,7 @@ Brak odstępstw zakresowych. Core Flow, data model i stack 1:1 z PRD. Poniżej r
 
 4. **Limit wysyłki e-maili 2/godz.** na remote (rate limit Supabase) — ograniczenie operacyjne przy re-testach logowania, nie funkcja produktu.
 
-5. **Hosting pod osobnym kontem org** — projekt Vercel pod `annagawlowskarealestates-projects`, Supabase ref `habgxhzewbposrxbztsc` poza organizacją zalogowaną w CLI. Surowe URL-e deploymentu zwracają 401 (Vercel deployment protection) — publiczny dostęp przez alias `cleartable-demo.vercel.app`.
+5. **Hosting pod osobnym kontem org** — projekty Vercel i Supabase poza organizacją zalogowaną w CLI. Surowe URL-e deploymentu zwracają 401 (Vercel deployment protection), publiczny jest tylko canonical alias.
 
 ## Dowody (artefakty w repo)
 - `scripts/prod_walkthrough.py` — prod end-to-end @375px, login (disposable inbox) → cap table → share → fresh incognito read-only. Zrzuty `screenshots/PROD-A..D-375.png`.
